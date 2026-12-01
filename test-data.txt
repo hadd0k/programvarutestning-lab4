@@ -1,0 +1,7 @@
+The quick brown fox
+A fox jumps over the lazy dog
+Foxes are clever
+Search me: needle in a haystack
+No matching word on this line
+needle appears again
+That is clever
