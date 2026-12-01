@@ -1,0 +1,7 @@
+#!/bin/sh
+# Wrapper so the program can be run as: ./search <pattern> <file>
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ ! -f "$DIR/out/Search.class" ] || [ "$DIR/src/Search.java" -nt "$DIR/out/Search.class" ]; then
+    javac -d "$DIR/out" "$DIR/src/Search.java" || exit 2
+fi
+exec java -cp "$DIR/out" Search "$@"

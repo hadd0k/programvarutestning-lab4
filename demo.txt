@@ -1,0 +1,6 @@
+The cat sat on the mat.
+A dog barked at the Cat.
+Concatenate these strings.
+No animals here.
+CAT is written in capitals.
+the category was wrong
